@@ -3,88 +3,72 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>اسم الباحث — موقع علمي</title>
-<meta name="description" content="موقع علمي شخصي لباحث دكتوراه في الدراسات الشرعية: فتاوى ودروس ومقالات وكتب.">
+<title>اسم الباحث — الموقع العلمي</title>
+<meta name="description" content="موقع علمي شخصي لباحث دكتوراه في الدراسات الشرعية: دروس وفتاوى ومقالات وكتب.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
-<header class="site-header">
+<header class="site-top">
   <div class="wrap">
-    <a class="brand" href="index.html"><span class="todo">اسم الباحث</span></a>
-    <nav class="site-nav" aria-label="أقسام الموقع">
-      <ul>
-        <li><a href="fatawa.html">الفتاوى</a></li>
-        <li><a href="durus.html">الدروس</a></li>
-        <li><a href="maqalat.html">المقالات</a></li>
-        <li><a href="kutub.html">الكتب</a></li>
-        <li><a href="sira.html">السيرة العلمية</a></li>
-        <li><a href="tawasul.html">التواصل</a></li>
-      </ul>
-    </nav>
+    <a class="brand" href="index.html"><strong><span class="todo">اسم الباحث</span></strong><span>الموقع العلمي</span></a>
+    <div class="top-tools">
+      <div class="hijri" data-hijri></div>
+      <form class="search" role="search" data-search data-global>
+        <input type="search" id="site-search" placeholder="البحث" aria-label="البحث في الموقع">
+        <button type="submit" aria-label="بحث"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
+      </form>
+    </div>
+    <div></div>
   </div>
 </header>
+<nav class="site-nav" aria-label="أقسام الموقع">
+  <div class="wrap">
+    <ul>
+      <li><a href="lessons.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C5 4.5 8 4.5 12 6.5c4-2 7-2 9-1V19c-2-1-5-1-9 1-4-2-7-2-9-1z"/><path d="M12 6.5V20"/></svg>دروس علمية</a></li>
+      <li><a href="fatwas.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16.5 4.5a2 2 0 013 3L8 19z"/><path d="M14 7l3 3"/></svg>فتاوى</a></li>
+      <li><a href="articles.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/></svg>مقالات</a></li>
+      <li><a href="books.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="4.5" height="18" rx="1"/><rect x="10.5" y="3" width="4.5" height="18" rx="1"/><path d="M17 5.5l3.5 1-4 14-3.5-1"/></svg>كتب</a></li>
+      <li><a href="lectures.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg>محاضرات</a></li>
+      <li><a href="cv.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>السيرة الذاتية</a></li>
+      <li><a href="ask.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 115 0c0 1.5-2.5 2-2.5 3.5M12 17h.01"/></svg>أرسل سؤالك</a></li>
+    </ul>
+  </div>
+</nav>
+
 <main id="main">
-
-<section class="hero">
   <div class="wrap">
-    <div>
-      <h1><span class="todo">اسم الباحث</span></h1>
-      <p class="lead">باحث دكتوراه في الدراسات الشرعية. أنشر هنا دروسي ومقالاتي وأعمالي العلمية، موثّقةً بمصادرها.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="maqalat.html">اقرأ المقالات</a>
-        <a class="btn btn-secondary" href="sira.html">السيرة العلمية</a>
-      </div>
-    </div>
-    <aside class="folio" aria-labelledby="folio-title">
-      <h2 id="folio-title">فهرس الموقع</h2>
-      <ol>
-        <li><a href="fatawa.html">الفتاوى</a></li>
-        <li><a href="durus.html">الدروس</a></li>
-        <li><a href="maqalat.html">المقالات</a></li>
-        <li><a href="kutub.html">الكتب</a></li>
-        <li><a href="sira.html">السيرة العلمية</a></li>
-        <li><a href="tawasul.html">التواصل</a></li>
-      </ol>
-    </aside>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>آخر ما نُشر</h2>
-      <a href="maqalat.html">جميع المقالات</a>
-    </div>
-<article class="entry">
-  <div class="margin"><span class="todo">التاريخ</span> · مقال</div>
-  <div><h3><span class="todo">عنوان المقال الأول</span></h3><p><span class="todo">ملخص من سطرين يبيّن مسألة المقال ومنهجه.</span></p></div>
-</article>
-<article class="entry">
-  <div class="margin"><span class="todo">التاريخ</span> · درس</div>
-  <div><h3><span class="todo">عنوان الدرس الأول</span></h3><p><span class="todo">اسم السلسلة ورقم الدرس وما يتناوله.</span></p></div>
-</article>
-<article class="entry">
-  <div class="margin"><span class="todo">التاريخ</span> · فتوى</div>
-  <div><h3><span class="todo">نص السؤال الأول</span></h3><p><span class="todo">مطلع الجواب ثم رابط النص الكامل.</span></p></div>
-</article>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="entry" style="border:0;padding:0">
-      <div class="margin"><h2 style="font-size:var(--text-md)">عن الباحث</h2></div>
-      <div class="prose">
-        <p><span class="todo">فقرة تعريفية موجزة: التخصص، والجامعة، وموضوع الرسالة، والاهتمامات البحثية.</span></p>
-        <p><a href="sira.html">السيرة العلمية كاملة</a></p>
-      </div>
+    <section class="feature" aria-label="مختارات">
+      <span class="kicker"><span class="todo">القسم</span></span>
+      <h2><span class="todo">عنوان المادة المختارة</span></h2>
+      <p><span class="todo">مقدمة المادة المختارة في سطرين.</span></p>
+    </section>
+    <div class="cols">
+      <section aria-labelledby="h-fat">
+        <h2 class="sec-title" id="h-fat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16.5 4.5a2 2 0 013 3L8 19z"/><path d="M14 7l3 3"/></svg>فتاوى</h2>
+        <article class="item"><h3><span class="todo">عنوان الفتوى الأول</span></h3><p class="excerpt"><span class="todo">مطلع النص في سطرين.</span></p><ul class="chips"><li class="chip">العبادات</li><li class="chip">النوازل المعاصرة</li></ul></article><article class="item"><h3><span class="todo">عنوان الفتوى الثاني</span></h3><p class="excerpt"><span class="todo">مطلع النص في سطرين.</span></p><ul class="chips"><li class="chip">المعاملات</li><li class="chip">النوازل المعاصرة</li></ul></article><article class="item"><h3><span class="todo">عنوان الفتوى الثالث</span></h3><p class="excerpt"><span class="todo">مطلع النص في سطرين.</span></p><ul class="chips"><li class="chip">فقه الأسرة</li><li class="chip">الحقوق الزوجية</li></ul></article>
+        <a class="more-link" href="fatwas.html">جميع الفتاوى</a>
+      </section>
+      <section aria-labelledby="h-les">
+        <h2 class="sec-title" id="h-les"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C5 4.5 8 4.5 12 6.5c4-2 7-2 9-1V19c-2-1-5-1-9 1-4-2-7-2-9-1z"/><path d="M12 6.5V20"/></svg>دروس علمية</h2>
+        <article class="item"><h3><span class="todo">عنوان الدرس الأول</span></h3><p class="excerpt"><span class="todo">مطلع النص في سطرين.</span></p></article><article class="item"><h3><span class="todo">عنوان الدرس الثاني</span></h3><p class="excerpt"><span class="todo">مطلع النص في سطرين.</span></p></article><article class="item"><h3><span class="todo">عنوان الدرس الثالث</span></h3><p class="excerpt"><span class="todo">مطلع النص في سطرين.</span></p></article>
+        <a class="more-link" href="lessons.html">جميع الدروس</a>
+      </section>
+      <section aria-labelledby="h-art">
+        <h2 class="sec-title" id="h-art"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/></svg>مقالات</h2>
+        <article class="item"><h3><span class="todo">عنوان المقال الأول</span></h3><p class="excerpt"><span class="todo">مطلع النص في سطرين.</span></p></article><article class="item"><h3><span class="todo">عنوان المقال الثاني</span></h3><p class="excerpt"><span class="todo">مطلع النص في سطرين.</span></p></article>
+        <a class="more-link" href="articles.html">جميع المقالات</a>
+      </section>
+      <section aria-labelledby="h-bk">
+        <h2 class="sec-title" id="h-bk"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="4.5" height="18" rx="1"/><rect x="10.5" y="3" width="4.5" height="18" rx="1"/><path d="M17 5.5l3.5 1-4 14-3.5-1"/></svg>كتب</h2>
+        <article class="item"><h3><span class="todo">عنوان الكتاب الأول</span></h3><p class="excerpt"><span class="todo">مطلع النص في سطرين.</span></p></article><article class="item"><h3><span class="todo">عنوان الكتاب الثاني</span></h3><p class="excerpt"><span class="todo">مطلع النص في سطرين.</span></p></article>
+        <a class="more-link" href="books.html">جميع الكتب</a>
+      </section>
     </div>
   </div>
-</section>
 </main>
 <footer class="site-footer">
   <div class="wrap">
@@ -92,5 +76,6 @@
     <p>موقع علمي شخصي</p>
   </div>
 </footer>
+<script src="assets/js/site.js"></script>
 </body>
 </html>
